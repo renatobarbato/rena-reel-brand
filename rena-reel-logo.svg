@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 120" width="372" height="120" role="img" aria-label="rena-reel">
+  <defs>
+    <linearGradient id="mark-bg" x1="0.12" y1="0" x2="0.88" y2="1">
+      <stop offset="0" stop-color="#f0b979"/>
+      <stop offset="0.55" stop-color="#e3a15a"/>
+      <stop offset="1" stop-color="#b97a38"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="84" height="84" rx="24" fill="url(#mark-bg)"/>
+  <rect x="18.75" y="18.75" width="82.5" height="82.5" rx="23.25" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+  <path d="M46 37.25v45.5l38.5-22.75z" fill="#221507"/>
+  <text x="124" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-1.4" fill="#ececf0">rena-reel</text>
+</svg>
